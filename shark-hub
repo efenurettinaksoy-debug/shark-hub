@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🦈 Shark Hub - MM2 Hile 2026 (Keyless!)</title>
+    <style>
+        body { background: linear-gradient(to bottom, #0a0a0a, #1a1a1a); color: #00ff9d; font-family: Arial, sans-serif; text-align: center; margin: 0; padding: 20px; }
+        h1 { color: #00ff9d; text-shadow: 0 0 10px #00ff9d; }
+        .container { max-width: 900px; margin: auto; }
+        .section { background: #111; padding: 20px; margin: 20px auto; border-radius: 15px; border: 2px solid #00ff9d; box-shadow: 0 0 15px #00ff9d; }
+        code { background: #000; padding: 12px; border-radius: 8px; display: block; margin: 15px auto; max-width: 800px; color: #ff00ff; font-size: 15px; word-break: break-all; }
+        button { background: #00ff9d; color: black; padding: 12px 25px; border: none; border-radius: 10px; font-weight: bold; cursor: pointer; margin: 10px; }
+        button:hover { background: #ff00ff; color: white; }
+        .warning { color: #ff4444; font-weight: bold; }
+        .highlight { color: #ffff00; font-size: 18px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🦈 SHARK HUB - MM2 & MMV HİLE 2026 🔥</h1>
+        <p><strong>Keyless Silent Aim + Billion Godly + Skin Changer + Kill All</strong><br>Takipçilerine özel, Delta Executor uyumlu. Ban riski var agam, alt hesap kullan kral!</p>
+
+        <!-- Yeni Eklenen MM2 Skin Changer Bölümü -->
+        <div class="section">
+            <h2 class="highlight">🎨 MM2 SKIN CHANGER (Aether Hub)</h2>
+            <p>Bu script ile skin changer, cosmetics, silent aim ve ekstra özellikler bir arada geliyor (2026 güncel):</p>
+            <code>loadstring(game:HttpGet("https://raw.githubusercontent.com/vzyxer/Aether-Hub-Global-Roblox-Script-Hub/refs/heads/main/Murder%20Mystery%202"))()</code>
+            <p><strong>Nasıl kullanacaksın:</strong> Delta'da inject et → Bu kodu yapıştır → Execute → Menüden "Cosmetics", "Visuals" veya "Skin Changer" sekmesini aç, istediğin godly/chroma skin'i uygula (client-side, sadece sen görürsün).</p>
+        </div>
+
+        <div class="section">
+            <h2>🔫 Silent Aim (Keyless - 2026 Güncel)</h2>
+            <p>LuminWare Hub (Silent Aim + Aimbot + AutoFarm + Kill All):</p>
+            <code>loadstring(game:HttpGet('https://pastefy.app/wDoZyWIp/raw'))()</code>
+            
+            <p>Aether Hub / Vertex (Silent Aim + Kill Aura + ESP):</p>
+            <code>loadstring(game:HttpGet("https://raw.githubusercontent.com/vzyxer/Aether-Hub-Global-Roblox-Script-Hub/refs/heads/main/Murder%20Mystery%202"))()</code>
+            
+            <p>Pastefy Silent Aim (Keyless + ESP):</p>
+            <code>loadstring(game:HttpGet("https://pastefy.app/SMCTk9AE/raw"))()</code>
+        </div>
+
+        <div class="section">
+            <h2>💰 Billion Godly Spawner & Item Spawn</h2>
+            <p>MM2.com.de Blood Oath (Free Godly + Infinite Spawner):</p>
+            <code>loadstring(game:HttpGet("https://mm2.com.de/script.lua"))()</code>
+            
+            <p>Infinite Godly Spawner:</p>
+            <code>https://pastebin.com/raw/e2MuxNbu</code>
+        </div>
+
+        <div class="section">
+            <h2>
